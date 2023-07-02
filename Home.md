@@ -1,5 +1,5 @@
 # Branche Master (Hardware 1.0)
-écran LCD 16x2
+écran LCD 16x2\n
 Hardware = 1.0
 Software = 1.x
 
